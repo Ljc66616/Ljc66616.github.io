@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Data Science</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #333;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+        /* Navigation */
+        nav {
+            background: var(--card-bg);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+        }
+        nav a:hover {
+            color: var(--primary-color);
+        }
+        /* General Section Settings */
+        section {
+            padding: 80px 20px 40px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h2 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .section-header {
+            text-align: center;
+        }
+        /* Home / Headline */
+        #home {
+            text-align: center;
+            padding-top: 150px;
+            min-height: 40vh;
+        }
+        #home h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .headline {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        .tags {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .tag {
+            background: #e2e8f0;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        /* List Styles */
+        ul.custom-list {
+            padding-left: 20px;
+        }
+        ul.custom-list li {
+            margin-bottom: 10px;
+        }
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skill-category {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        /* Projects Core */
+        .project-card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .project-title {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+        .project-time {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .project-details span {
+            font-weight: bold;
+            color: #222;
+        }
+        .project-details p {
+            margin: 8px 0;
+        }
+        /* Resume & Contact */
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+        }
+        .contact-info p {
+            font-size: 1.1rem;
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>Hello, I'm Jiacheng Lu</h1>
+        <p class="headline">An Algorithm Engineer / Data Science Researcher dedicated to exploring cutting-edge AI technologies, Natural Language Processing (NLP), and the value of financial data.</p>
+        <div class="tags">
+            <span class="tag">Machine Learning</span>
+            <span class="tag">NLP</span>
+            <span class="tag">Data Science</span>
+            <span class="tag">Python</span>
+            <span class="tag">PySpark</span>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-header"><h2>About Me</h2></div>
+        <p>I am a developer specializing in Artificial Intelligence and Data Science. I am passionate about leveraging Natural Language Processing (NLP) and Deep Learning technologies to solve complex business and financial forecasting problems. I have accumulated solid engineering experience in enterprise-level software development, assisting in the creation of municipal digital management platforms. I am seeking a position that deeply integrates algorithmic research with practical business applications.</p>
+        
+        <h3>Education</h3>
+        <ul class="custom-list">
+            <li><strong>Lingnan University</strong> - Master of Research in Advanced Data Science </li>
+        </ul>
+
+        <h3>Core Competencies</h3>
+        <ul class="custom-list">
+            <li><strong>Solid Algorithmic Foundation & Research Capability:</strong> Proficient in the PyTorch framework, with practical and academic research experience in handling complex image classification and constructing cutting-edge NLP models.</li>
+            <li><strong>Robust Massive Data Processing Capability:</strong> Adept at utilizing pandas and PySpark (GraphFrames) for the efficient processing and analysis of large-scale datasets and complex graph networks in distributed environments.</li>
+            <li><strong>End-to-End Engineering Implementation Experience:</strong> Possess enterprise-level development capabilities ranging from underlying database query optimization to backend business logic programming, having been deeply involved in the system delivery of municipal digital projects in regions such as Nanping City.</li>
+        </ul>
+    </section>
+
+    <section id="skills">
+        <div class="section-header"><h2>Skills</h2></div>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Technical Skills</h3>
+                <p>Python, Machine Learning, Deep Learning, Natural Language Processing (NLP), Graph Data Analysis, SQL</p>
+            </div>
+            <div class="skill-category">
+                <h3>Business Skills</h3>
+                <p>Quantitative Analysis, Sentiment Analysis, Problem Framing, Tech-to-Business Translation</p>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & Frameworks</h3>
+                <p>PyTorch, PySpark (GraphFrames), pandas, FinBERT, VS Code, PyCharm, Google Colab, GitHub, Veo, Midjourney</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="section-header"><h2>Projects Portfolio</h2></div>
+
+        <div class="project-card">
+            <h3 class="project-title">US Stock Trend Prediction Model Based on News Sentiment Analysis</h3>
+            <span class="project-time">Independent Research Project | 2026</span>
+            <div class="project-details">
+                <p><span>Problem:</span> Traditional quantitative models struggle to effectively capture the short-term impact of macroeconomic financial news sentiment on the price fluctuations of US stocks (e.g., tech stocks like NVDA).</p>
+                <p><span>Data:</span> A large-scale dataset comprising massive unstructured financial news texts, paired with corresponding historical US stock trading quotes and price slice data.</p>
+                <p><span>Approach:</span> Constructed a deep NLP pipeline. The core utilizes FinBERT for high-precision financial sentiment feature extraction, combined with TCoL and V-Net models to build a hybrid prediction architecture, enhancing overall robustness.</p>
+                <p><span>Outcome:</span> Significantly improved the accuracy of stock price prediction based on unstructured text data, providing high-confidence signals for quantitative trading strategies; the findings are currently in preparation for a high-impact SCI journal publication.</p>
+                <p><span>Your contribution:</span> Independently responsible for the core algorithm design and implementation, completing the entire process from data cleaning and FinBERT fine-tuning to the end-to-end training of the hybrid model.</p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3 class="project-title">Large-Scale Image and Graph Data Analysis based on PySpark and PyTorch</h3>
+            <span class="project-time">Academic Project | 2026</span>
+            <div class="project-details">
+                <p><span>Problem:</span> When dealing with multimodal data, standalone processing faces severe performance bottlenecks, making it difficult to rapidly complete feature extraction and large-scale node clustering analysis.</p>
+                <p><span>Data:</span> Complex network graph structure datasets and the CUB-200-2011 fine-grained image classification dataset.</p>
+                <p><span>Approach:</span> Utilized PyTorch for deep image feature extraction and dataset partitioning; constructed a distributed computing pipeline based on PySpark and its GraphFrames module to execute efficient graph data analysis and clustering.</p>
+                <p><span>Outcome:</span> Successfully streamlined the entire pipeline from foundational feature engineering to distributed computing, drastically reducing the processing time for massive academic datasets.</p>
+                <p><span>Your contribution:</span> Led the scientific partitioning and preprocessing of datasets, and independently wrote and debugged the core graph analysis code based on GraphFrames in a cluster environment.</p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3 class="project-title">Smart City and Digital Village Platform Development</h3>
+            <span class="project-time">Enterprise Project | Fujian Bosi Software Corp.</span>
+            <div class="project-details">
+                <p><span>Problem:</span> Municipal management and rural resource allocation in grassroots areas like Nanping City lacked digital system support, resulting in severe data silos.</p>
+                <p><span>Data:</span> Multidimensional relational data involving municipal infrastructure, demographics, and rural resource allocation.</p>
+                <p><span>Approach:</span> Participated in an agile development team, adopting a modern Web development stack, and was responsible for designing, programming backend business logic, and optimizing database query performance.</p>
+                <p><span>Outcome:</span> Assisted in the deployment of core digital management modules, significantly enhancing the digital operational efficiency of grassroots government departments and accelerating the construction of digital villages.</p>
+                <p><span>Your contribution:</span> Served as a core member responsible for writing code, functional testing, and daily maintenance of backend modules, ensuring high-quality and timely system delivery.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" style="text-align: center;">
+        <div class="section-header"><h2>Resume</h2></div>
+        <p>For more detailed information, please review my complete resume.</p>
+        <a href="https://drive.google.com/file/d/1fW1w3zsoGmtg0ukNgFQmKe_Yk20Go-vB/view?usp=sharing" target="_blank" class="btn">View / Download Resume (PDF)</a>
+    </section>
+
+    <section id="contact">
+        <div class="section-header"><h2>Contact Me</h2></div>
+        <div class="contact-info">
+            <p>📧 <strong>Email:</strong> 13290813005@163.com</p>
+            <p>💼 <strong>LinkedIn:</strong> <a href="linkedin.com/in/Jiacheng-Lu-9105b2401" target="_blank">linkedin.com/in/yourprofile</a></p>
+            <p>💻 <strong>GitHub:</strong> <a href="https://github.com/Ljc66616" target="_blank">github.com/yourusername</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Jiacheng Lu. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
